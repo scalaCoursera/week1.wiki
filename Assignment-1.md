@@ -2,7 +2,7 @@ The Assignment
 
 Part 1: Obtain the Project Files
 
-Download the example.zip handout archive file and extract it somewhere on your machine.
+[Download the example.zip](http://alaska.epfl.ch/~dockermoocs/progfun2/example.zip) handout archive file and extract it somewhere on your machine.
 
 Part 2: Using the Scala REPL
 
@@ -28,27 +28,22 @@ In the sbt console, start the Scala REPL by typing console.
 
 
 
-1
-2
-3
-4
+```java
 > console
 [info] Starting scala interpreter...
 scala>
+```
 The classes of the assignment are available inside the REPL, so you can for instance import all the methods from object Lists:
 
 
-
-1
-2
-3
-4
-5
+```java
 scala> import example.Lists._
 import example.Lists._
 scala> max(List(1,3,2))
 res1: Int = 3
+```
 Using a Main Object
+
 
 Another way to run your code is to create a new Main object that can be executed by the Java Virtual Machine.
 
@@ -59,12 +54,11 @@ In order to make the object executable it has to extend the type App. Change the
 
 
 
-1
-2
-3
+```java
 object Main extends App {
   println(Lists.max(List(1,3,2)))
 }
+```
 Now the Main object can be executed. In order to do so in eclipse:
 
 Right-click on the file Main.scala
@@ -86,14 +80,7 @@ In order to submit, you need to have your coursera username and your submission 
 Submitting in sbt is simply done by invoking the submit task:
 
 
-
-1
-2
-3
-4
-5
-6
-7
+```java
 > submit your.email@domain.com submissionPassword
 [info] Connecting to coursera. Obtaining challenge...
 [info] Computing challenge response...
@@ -102,5 +89,6 @@ Submitting in sbt is simply done by invoking the submit task:
     been accepted and will be graded shortly.
 [success] Total time: 2 s, completed Aug 30, 2012 4:30:10 PM
 > 
+```
 Once you submit your solution, you should see your grade and a feedback about your code on the Coursera website within 10 minutes. If you want to improve your grade, just submit an improved solution. The best of all your submissions will count as the final grade.
 
